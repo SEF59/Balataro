@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
-namespace Belato
+namespace Belatro
 {
     enum Value
     {
@@ -35,4 +35,3 @@ namespace Belato
 
     }
 }
-
